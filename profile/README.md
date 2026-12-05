@@ -91,4 +91,4 @@ npx promptfoo@latest view
 
 **Contribute:** [Contributing Guide](https://www.promptfoo.dev/docs/contributing/) · [Good First Issues](https://github.com/promptfoo/promptfoo/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Report Issues](https://github.com/promptfoo/promptfoo/issues)
 
-**Learn:** [LLM Vulnerability Database](https://www.promptfoo.dev/docs/red-team/vulnerability-types/) · [Security Research Blog](https://www.promptfoo.dev/blog/)
+**Learn:** [Security Research Blog](https://www.promptfoo.dev/blog/)
